@@ -3,9 +3,15 @@
 Dialogue-led AI commercials and UGC, produced end-to-end: concept, script, AI generation (Higgsfield, Kling, Seedance), voice (ElevenLabs), edit and captions (CapCut). Behind-camera production — no presenter needed.
 
 ## Selected work
-- Portfolio and UGC reels: https://kigba.com
-- Business Instagram: @kigba.hq
-- TikTok / Instagram creator work: @oladotunhq
+Full portfolio — The Vault (13 selected works): https://kigba.com/vault/
+- Vitamin C Serum Campaign — cinematic AI product campaign (featured)
+- VELDT Oil Demo Ad — UGC reel, 0:28
+- Clothing UGC Concept — AI video ad / lifestyle, 0:31
+- Moniepoint Demo Concept — fintech storytelling / product demo, 0:58
+- GRVND Fragrance + GRVND Product Story — luxury product visuals/storytelling
+- SHEA Beauty Visual, Mímó Product Visual, VELDT Hair Oil, Vitamin C Serum Concept — AI product visuals
+- ADÉ Rosemary Crown — AI hair-serum commercial (see Proof)
+- Business Instagram: @kigba.hq · TikTok/Instagram creator work: @oladotunhq
 
 ## Proof
 - ADÉ Rosemary Crown AI hair-serum commercial — 1,217 views, 1,058 viewers and 34s average watch time in its first day. Dialogue/conflict hook, not spectacle.
